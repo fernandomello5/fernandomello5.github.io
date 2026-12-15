@@ -1,16 +1,15 @@
 ---
 layout: page
 title: About me
-subtitle: Why you'd want to go on a date with me
+subtitle: Who am I?
 ---
 
-My name is Inigo Montoya. I have the following qualities:
+# About Me
 
-- I rock a great mustache
-- I'm extremely loyal to my family
+Hey, I'm Fernando. I live in Curitiba, Brazil, where I work with Data and Product Management.
 
-What else do you need?
+Outside of work, I'm usually listening to music, cooking something good, or enjoying a glass of wine. I'm a big fan of classic rock, blues, and pretty much anything with a good guitar riff. I also play a bit of guitar, although there's still plenty of room for improvement.
 
-### My story
+I'm into food, wine, books, video games, and anything that gives me an excuse to spend time with friends and family.
 
-To be honest, I'm having some trouble remembering right now, so why don't you just watch [my movie](https://en.wikipedia.org/wiki/The_Princess_Bride_%28film%29) and it will answer **all** your questions.
+That's pretty much it. Good music, good food, good people. Can't complain.
